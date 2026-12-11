@@ -60,22 +60,36 @@
 **🏢 Equipe de IA** · Singular TEC
 - **Problema:** uma empresa pequena precisa produzir conteúdo, prospectar e montar sites sem ter uma equipe para cada coisa.
 - **Solução:** funcionários de IA por área (conteúdo, marketing, comercial, sites e recepção) que recebem pedidos no Telegram, trabalham e entregam uma prévia para eu aprovar antes de qualquer coisa ir ao ar.
-- **Resultado:** 10 funcionários em 5 áreas, segundo o organograma interno de outubro de 2026.
 - **Meu papel:** desenhei e construí do zero, e opero no dia a dia.
 
 **🎬 Motion com IA** · Singular TEC
 - **Problema:** vídeo curto de marca costuma levar dias de idas e vindas, e erros de texto ou contraste passam.
 - **Solução:** um agente que propõe a ideia e o roteiro, faz o vídeo e o confere quadro a quadro, com travas que recusam número inventado, texto fora da margem e contraste baixo.
-- **Meu papel:** criei o método e as ferramentas; a versão genérica vai virar código aberto.
+- **Meu papel:** criei o método e as ferramentas; a versão aberta é o [motion-kit](https://github.com/mgbn01/motion-kit).
 
 **🧭 Kit de Produção** · Singular TEC
 - **Problema:** trabalho feito com IA sai rápido, mas sem planejamento na medida e sem prova de que funciona.
 - **Solução:** um método proporcional à tarefa: entender, planejar, executar, verificar com evidência e entregar, com revisão independente por outro modelo quando vale a pena.
-- **Meu papel:** escrevi o método, que guia o trabalho da Singular com IA.
-
-<sub>Fontes: o número de funcionários de IA vem do organograma interno da operação, de outubro de 2026.</sub>
+- **Meu papel:** escrevi o método, que guia o trabalho da Singular com IA e está aberto no [kit-producao-singular](https://github.com/mgbn01/kit-producao-singular).
 
 </details>
+
+<br/>
+
+<div align="center">
+
+## 📂 Código aberto
+
+Tudo com licença MIT, em português.
+
+</div>
+
+| Projeto | O que é |
+|---|---|
+| [Kit de Produção Singular](https://github.com/mgbn01/kit-producao-singular) | O método que guia o trabalho com IA: entender, planejar, executar, verificar com evidência e entregar. Versão 1.6. |
+| [motion-kit](https://github.com/mgbn01/motion-kit) | Skills de vídeo de motion para o Claude Code, em Remotion e HyperFrames, com aprovação do roteiro e conferência quadro a quadro. |
+| [Claude + Codex + Grok](https://github.com/mgbn01/orquestrando-claude-codex-grok-skill) | Skill que liga o Claude Code ao Codex e ao Grok, com o método para conferir o que eles devolvem. |
+| [Mapa Geo Brasil](https://github.com/mgbn01/mapa-geo-brasil) | Mapa interativo com dados públicos de geologia, minerais, águas, solo e riscos do Brasil (SGB, ANA, IBGE, ISRIC). |
 
 <br/>
 
